@@ -1,0 +1,7 @@
+{
+    "java.project.referencedLibraries": [
+        "c:\\Users\\Acer\\Downloads\\mysql-connector-j-9.5.0\\mysql-connector-j-9.5.0.jar",
+        "c:\\Users\\Acer\\Downloads\\mysql-connector-j-9.5.0\\mysql-connector-j-9.5.0\\mysql-connector-j-9.5.0.jar"
+    ],
+    "java.debug.settings.vmArgs": "--module-path C:/javafx-sdk-26/lib --add-modules javafx.controls"
+}

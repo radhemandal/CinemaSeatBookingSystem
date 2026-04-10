@@ -1,0 +1,11 @@
+{
+    "java.project.referencedLibraries": {
+        "include": [
+            "C:/Users/Acer/Downloads/openjfx-26_windows-x64_bin-sdk/javafx-sdk-26/lib/*.jar",
+            "C:/Users/Acer/Downloads/mysql-connector-j-9.5.0/mysql-connector-j-9.5.0/mysql-connector-j-9.5.0.jar"
+        ],
+        "exclude": []
+    },
+    "java.project.sourcePaths": ["src"],
+    "java.project.outputPath": "out"
+}

@@ -1,0 +1,16 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Launch CinemaBookingSystem",
+            "request": "launch",
+            "mainClass": "cinema.Main",
+            "vmArgs": "--module-path 'C:/Users/Acer/Downloads/openjfx-26_windows-x64_bin-sdk/javafx-sdk-26/lib' --add-modules javafx.controls --add-opens javafx.controls/com.sun.javafx.scene.control.behavior=ALL-UNNAMED --add-opens javafx.base/com.sun.javafx.event=ALL-UNNAMED",
+            "args": "",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "internalConsoleOptions": "neverOpen"
+        }
+    ]
+}
